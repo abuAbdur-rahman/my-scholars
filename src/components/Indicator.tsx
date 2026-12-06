@@ -1,4 +1,4 @@
-import Marquee from "react-marquee-slider";
+import Marquee from "@/components/Marquee";
 import { SkipBack, Play, SkipForward, Pause } from "lucide-react";
 import { Action } from "@/hooks/useLectursPlay";
 import { Button } from "./ui/button";

@@ -2,7 +2,7 @@ import { Button } from "@/components/ui/button";
 import { queryById } from "@/db/query";
 import { ArrowLeft, Pause, Play as Player } from "lucide-react";
 import { useEffect, useState } from "react";
-import Marquee from "react-marquee-slider";
+import Marquee from "@/components/Marquee";
 import ReactPlayer from "react-player";
 import { useQuery } from "react-query";
 import {

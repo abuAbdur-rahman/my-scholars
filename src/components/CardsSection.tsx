@@ -5,7 +5,7 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "./ui/
 import { Skeleton } from "@/components/ui/skeleton";
 import { useQuery} from 'react-query'
 import { queryNew, querySearch } from "@/db/query";
-import Marquee from 'react-marquee-slider';
+import Marquee from '@/components/Marquee';
 
 
 type Props = {
